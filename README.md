@@ -1,4 +1,4 @@
-# Part 1 Test Automation
+# Part 1: Test Automation (hands-on)
 
 ## Overview
 
