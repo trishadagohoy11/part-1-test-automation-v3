@@ -1,11 +1,5 @@
 from robot.api.deco import keyword
 
-# products.yaml is the source of truth for what Swag Labs' inventory page
-# should be showing. Unlike accounts.yaml (checked against a hardcoded
-# reference), there's no independent doc to check products.yaml against -
-# so this validates the other direction: what's actually rendered on the
-# page, against the file.
-
 
 @keyword('Validate Product Details')
 def validate_product_details(item_name, description, price, button, products_data):

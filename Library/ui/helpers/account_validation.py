@@ -1,10 +1,5 @@
 from robot.api.deco import keyword
 
-# The six usernames Swag Labs documents as "Accepted usernames" on its own
-# login page, plus the single shared password it documents. This is the
-# source of truth this library checks accounts.yaml against - if either
-# list ever drifts from the other, this keyword fails loudly instead of
-# quietly testing the wrong (or an incomplete) set of accounts.
 DOCUMENTED_USERNAMES = {
     "standard_user",
     "locked_out_user",
