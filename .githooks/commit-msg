@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+#
+# Enforces this project's commit message format:
+#   TED-<ticket number> <type>: <message>
+# "TED" is the author's initials, used as the ticket prefix.
+# <type> is one of: build, chore, feature, fix, refactor, test, WIP
+#
+# Example: TED-123 feature: add login negative test for locked out user
+
+commit_msg_file="$1"
+subject_line=$(head -n 1 "$commit_msg_file")
+
+pattern="^TED-[0-9]+ (build|chore|feature|fix|refactor|test|WIP): .+$"
+
+if ! [[ "$subject_line" =~ $pattern ]]; then
+    echo "ERROR: Commit message does not match the required format." >&2
+    echo "  Expected: TED-<ticket number> <type>: <message>" >&2
+    echo "  <type> must be one of: build, chore, feature, fix, refactor, test, WIP" >&2
+    echo "  Example:  TED-123 feature: add login negative test for locked out user" >&2
+    echo "" >&2
+    echo "  Got: $subject_line" >&2
+    exit 1
+fi
+
+exit 0

@@ -1,0 +1,11 @@
+# Swag Labs' documented accounts. All share one password; each username has
+# a different behavior once logged in, except locked_out_user,
+# which is blocked at login itself.
+shared_password: secret_sauce
+accounts:
+  - username: standard_user
+  - username: locked_out_user
+  - username: problem_user
+  - username: performance_glitch_user
+  - username: error_user
+  - username: visual_user
